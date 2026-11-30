@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:58:10+09:00",
+ "updated": "2026-11-30T10:47:27+09:00",
  "games": [
   {
    "id": "K1-2026-4-1",
@@ -15068,10 +15068,10 @@
    "away": "K05",
    "home_name": "울산",
    "away_name": "전북",
-   "home_score": null,
-   "away_score": null,
-   "status": "예정",
-   "status_code": "NS"
+   "home_score": 1,
+   "away_score": 2,
+   "status": "종료",
+   "status_code": "FE"
   },
   {
    "id": "K1-2026-1-222",
@@ -15085,10 +15085,10 @@
    "away": "K21",
    "home_name": "인천",
    "away_name": "강원",
-   "home_score": null,
-   "away_score": null,
-   "status": "예정",
-   "status_code": "NS"
+   "home_score": 1,
+   "away_score": 4,
+   "status": "종료",
+   "status_code": "FE"
   },
   {
    "id": "K1-2026-1-223",
