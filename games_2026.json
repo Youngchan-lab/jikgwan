@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:07:34+09:00",
+ "updated": "2026-12-07T10:42:15+09:00",
  "games": [
   {
    "id": "K1-2026-4-1",
@@ -15153,10 +15153,10 @@
    "away": "K01",
    "home_name": "대전",
    "away_name": "울산",
-   "home_score": null,
-   "away_score": null,
-   "status": "예정",
-   "status_code": "NS"
+   "home_score": 3,
+   "away_score": 1,
+   "status": "종료",
+   "status_code": "FE"
   },
   {
    "id": "K1-2026-1-227",
@@ -15170,10 +15170,10 @@
    "away": "K09",
    "home_name": "강원",
    "away_name": "서울",
-   "home_score": null,
-   "away_score": null,
-   "status": "예정",
-   "status_code": "NS"
+   "home_score": 1,
+   "away_score": 1,
+   "status": "종료",
+   "status_code": "FE"
   },
   {
    "id": "K1-2026-1-228",
@@ -15187,6 +15187,40 @@
    "away": "K18",
    "home_name": "전북",
    "away_name": "인천",
+   "home_score": 2,
+   "away_score": 1,
+   "status": "종료",
+   "status_code": "FE"
+  },
+  {
+   "id": "K1-2026-3-1",
+   "league": "K1",
+   "series": "하나은행 K리그 승강 PO 2026",
+   "round": 1,
+   "date": "2026-12-09",
+   "time": "19:00",
+   "stadium": "목동 종합",
+   "home": "K31",
+   "away": "K22",
+   "home_name": "서울E",
+   "away_name": "광주",
+   "home_score": null,
+   "away_score": null,
+   "status": "예정",
+   "status_code": "NS"
+  },
+  {
+   "id": "K1-2026-3-2",
+   "league": "K1",
+   "series": "하나은행 K리그 승강 PO 2026",
+   "round": 2,
+   "date": "2026-12-12",
+   "time": "14:00",
+   "stadium": "GWANGJU_WC",
+   "home": "K22",
+   "away": "K31",
+   "home_name": "광주",
+   "away_name": "서울E",
    "home_score": null,
    "away_score": null,
    "status": "예정",
