@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:43:07+09:00",
+ "updated": "2026-12-12T19:24:49+09:00",
  "games": [
   {
    "id": "K1-2026-4-1",
@@ -15221,10 +15221,10 @@
    "away": "K31",
    "home_name": "광주",
    "away_name": "서울E",
-   "home_score": null,
-   "away_score": null,
-   "status": "예정",
-   "status_code": "NS"
+   "home_score": 2,
+   "away_score": 1,
+   "status": "종료",
+   "status_code": "FE"
   }
  ]
 }
